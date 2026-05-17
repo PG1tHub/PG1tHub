@@ -42,5 +42,5 @@ LangGraph · LangChain · RAG · Text-to-SQL · Anthropic Claude API · OpenAI A
 
 ### Reach
 
-- LinkedIn: `<https://www.linkedin.com/in/%EC%A7%80%EC%9B%90-%EB%B0%95-99660a339/>`
+- LinkedIn: <https://www.linkedin.com/in/%EC%A7%80%EC%9B%90-%EB%B0%95-99660a339/>
 - Email: parkpark827@gmail.com
